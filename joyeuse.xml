@@ -16,11 +16,9 @@
 
     <!-- Remove Original Project -->
     <remove-project name="vendor_aosp"/>
-    <remove-project name="frameworks_base"/>
   
     <!-- Custom Repositories -->
     <project path="vendor/aosp" name="nekoshirro/android_vendor_aosp" remote="github" revision="thirteen-plus"/>
-    <project path="frameworks/base" name="nekoshirro/android_frameworks_base" remote="github" revision="thirteen-plus"/>
     <project path="vendor/xiaomi/miatoll-gcam" name="vendor_xiaomi_miatoll-gcam" remote="pixel-devices-blobs" revision="thirteen"/>
 
 </manifest>
